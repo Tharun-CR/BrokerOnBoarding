@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>BrokerOnBoard — Onboard brokers in minutes, not weeks</title>
+  <meta name="description" content="The operations layer for modern brokerages. Replace 47-page onboarding packets with a guided digital flow — KYC, e-signatures, compliance, and activation in under a day." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============== NAV ============== -->
+  <header class="bo-navbar" id="navbar">
+    <div class="container">
+      <div class="bo-navbar-inner">
+        <a href="#" class="bo-logo" aria-label="BrokerOnBoard home">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.6"/>
+            <ellipse cx="16" cy="16" rx="14" ry="6" stroke="currentColor" stroke-width="1.6" transform="rotate(45 16 16)"/>
+            <ellipse cx="16" cy="16" rx="14" ry="6" stroke="currentColor" stroke-width="1.6" transform="rotate(-45 16 16)"/>
+            <circle cx="16" cy="16" r="2.4" fill="currentColor"/>
+          </svg>
+          <span>BrokerOnBoard</span>
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="bo-nav-links">
+            <li><a href="#features">Overview</a></li>
+            <li><a href="#workflow">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">About</a></li>
+          </ul>
+        </nav>
+
+        <a href="#" class="btn-pill btn-pill-ghost bo-signin">Sign in</a>
+
+        <button class="bo-mobile-toggle" aria-label="Open menu" aria-controls="mobileMenu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="bo-mobile-overlay" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation">
+    <button class="bo-mobile-close" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+    <a href="#features">Overview</a>
+    <a href="#workflow">Features</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">About</a>
+    <a href="#" class="btn-pill btn-pill-light" style="margin-top:12px">Sign in</a>
+  </div>
+
+  <!-- ============== HERO ============== -->
+  <section class="bo-hero">
+    <div class="bo-hero-aurora" aria-hidden="true"></div>
+    <div class="bo-hero-noise" aria-hidden="true"></div>
+
+    <div class="bo-hero-content">
+      <span class="bo-hero-eyebrow">
+        <span class="bo-pulse" aria-hidden="true"></span>
+        SOC 2 Type II · Live in 14 countries
+      </span>
+
+      <h1 class="bo-hero-headline">
+        <span class="word" style="animation-delay:.20s">Onboard&nbsp;</span><span class="word" style="animation-delay:.26s">brokers&nbsp;</span><span class="word" style="animation-delay:.32s">in&nbsp;</span><span class="word" style="animation-delay:.38s">minutes,&nbsp;</span><span class="word" style="animation-delay:.44s">not&nbsp;</span><span class="word" style="animation-delay:.50s">weeks.</span>
+      </h1>
+
+      <p class="bo-hero-subhead">
+        Replace 47-page onboarding packets with a guided digital flow. Brokers verify, sign, and start trading in under a day — without a single phone call from your ops team.
+      </p>
+
+      <div class="bo-hero-ctas">
+        <a href="#" class="btn-pill btn-pill-light">Schedule a Demo <i class="bi bi-arrow-right"></i></a>
+        <a href="#" class="btn-pill btn-pill-ghost">Contact Sales</a>
+      </div>
+    </div>
+
+    <!-- laptop mockup -->
+    <div class="bo-hero-laptop" id="heroLaptop">
+      <div class="bo-laptop-frame">
+        <div class="bo-laptop-screen">
+          <aside class="mock-sidebar">
+            <div class="mock-sidebar-brand">
+              <i class="bi bi-hexagon-fill" style="color: var(--accent-cyan); margin-right:6px"></i>BrokerOnBoard
+            </div>
+            <div class="mock-nav-item active"><i class="bi bi-grid-1x2-fill"></i> Dashboard</div>
+            <div class="mock-nav-item"><i class="bi bi-people"></i> Brokers</div>
+            <div class="mock-nav-item"><i class="bi bi-file-earmark-text"></i> Applications</div>
+            <div class="mock-nav-item"><i class="bi bi-shield-check"></i> KYC</div>
+            <div class="mock-nav-item"><i class="bi bi-pen"></i> Agreements</div>
+            <div class="mock-nav-item"><i class="bi bi-bank2"></i> Compliance</div>
+            <div class="mock-nav-item"><i class="bi bi-bar-chart"></i> Reports</div>
+          </aside>
+          <main class="mock-main">
+            <div class="mock-header">
+              <div class="mock-title">Active Onboardings</div>
+              <div class="mock-pill"><span class="bo-pulse" style="display:inline-block;margin-right:6px;vertical-align:middle"></span>12 LIVE</div>
+            </div>
+            <div class="mock-cards">
+              <div class="mock-card">
+                <div class="mock-card-label">PENDING KYC</div>
+                <div class="mock-card-value">47</div>
+              </div>
+              <div class="mock-card">
+                <div class="mock-card-label">AWAITING SIGN</div>
+                <div class="mock-card-value">18</div>
+              </div>
+              <div class="mock-card">
+                <div class="mock-card-label">READY TO ACTIVATE</div>
+                <div class="mock-card-value">9</div>
+              </div>
+            </div>
+            <div class="mock-chart">
+              <div class="mock-chart-label">Completion rate — last 30 days</div>
+              <svg viewBox="0 0 400 140" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#4ad8ff" stop-opacity="0.45"/>
+                    <stop offset="100%" stop-color="#4ad8ff" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="chartStroke" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#8b5cf6"/>
+                    <stop offset="50%" stop-color="#d946ef"/>
+                    <stop offset="100%" stop-color="#4ad8ff"/>
+                  </linearGradient>
+                </defs>
+                <path d="M0,100 L40,92 L80,96 L120,78 L160,82 L200,60 L240,66 L280,42 L320,48 L360,28 L400,20 L400,140 L0,140 Z" fill="url(#chartFill)"/>
+                <path d="M0,100 L40,92 L80,96 L120,78 L160,82 L200,60 L240,66 L280,42 L320,48 L360,28 L400,20" fill="none" stroke="url(#chartStroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </main>
+        </div>
+        <div class="bo-laptop-base" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== LOGO MARQUEE ============== -->
+  <section class="bo-marquee" aria-label="Trusted by">
+    <div class="container">
+      <div class="bo-marquee-label">Trusted by leading brokerages</div>
+    </div>
+    <div class="bo-marquee-track">
+      <div class="bo-marquee-row">
+        <div class="bo-marquee-item">NORTHWIND</div>
+        <div class="bo-marquee-item">MERIDIAN</div>
+        <div class="bo-marquee-item">CASTLEROCK</div>
+        <div class="bo-marquee-item">ARGOSY</div>
+        <div class="bo-marquee-item">BLACKWOOD</div>
+        <div class="bo-marquee-item">HARBORLINE</div>
+        <div class="bo-marquee-item">KESTREL</div>
+        <div class="bo-marquee-item">PINNACLE</div>
+        <!-- duplicate for seamless loop -->
+        <div class="bo-marquee-item" aria-hidden="true">NORTHWIND</div>
+        <div class="bo-marquee-item" aria-hidden="true">MERIDIAN</div>
+        <div class="bo-marquee-item" aria-hidden="true">CASTLEROCK</div>
+        <div class="bo-marquee-item" aria-hidden="true">ARGOSY</div>
+        <div class="bo-marquee-item" aria-hidden="true">BLACKWOOD</div>
+        <div class="bo-marquee-item" aria-hidden="true">HARBORLINE</div>
+        <div class="bo-marquee-item" aria-hidden="true">KESTREL</div>
+        <div class="bo-marquee-item" aria-hidden="true">PINNACLE</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FEATURES ============== -->
+  <section class="bo-section" id="features">
+    <div class="container">
+      <div data-aos="fade-up">
+        <span class="bo-eyebrow">What we do</span>
+        <h2>Everything brokers need.<br/>Nothing they don't.</h2>
+        <p class="bo-section-sub">A complete onboarding stack, built for the most regulated industry on earth.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="glass bo-feature-card">
+            <div class="bo-feature-icon"><i class="bi bi-shield-check"></i></div>
+            <h3>KYC Automation</h3>
+            <p>Pull identity documents, run OCR, and verify against 200+ government and sanctions lists in under 60 seconds.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass bo-feature-card">
+            <div class="bo-feature-icon"><i class="bi bi-pen"></i></div>
+            <h3>E-Signature Workflows</h3>
+            <p>Generate, route, and countersign broker agreements without leaving the dashboard. Audit-ready every step of the way.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass bo-feature-card">
+            <div class="bo-feature-icon"><i class="bi bi-bank2"></i></div>
+            <h3>Compliance Engine</h3>
+            <p>Real-time regulatory checks across FINRA, IRDAI, SEBI, and 14 other jurisdictions — built by ex-bank compliance teams.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== WORKFLOW ============== -->
+  <section class="bo-section" id="workflow">
+    <div class="container">
+      <div data-aos="fade-up">
+        <span class="bo-eyebrow">How it works</span>
+        <h2>From invite to active in 4 steps.</h2>
+        <p class="bo-section-sub">Most brokers complete onboarding before lunch.</p>
+      </div>
+
+      <div class="bo-workflow-grid">
+        <div class="glass bo-step" data-aos="fade-up" data-aos-delay="0">
+          <div class="bo-step-num">01</div>
+          <h3>Invite &amp; Apply</h3>
+          <p>Send a single link. Brokers complete a guided application from any device — no PDFs, no email chains.</p>
+        </div>
+        <div class="glass bo-step" data-aos="fade-up" data-aos-delay="100">
+          <div class="bo-step-num">02</div>
+          <h3>Verify Identity</h3>
+          <p>Documents are captured, parsed, and cross-checked against KYC and AML registries automatically.</p>
+        </div>
+        <div class="glass bo-step" data-aos="fade-up" data-aos-delay="200">
+          <div class="bo-step-num">03</div>
+          <h3>Sign Agreements</h3>
+          <p>Counsel-approved templates pre-fill with the broker's data. One click, e-sign, done.</p>
+        </div>
+        <div class="glass bo-step" data-aos="fade-up" data-aos-delay="300">
+          <div class="bo-step-num">04</div>
+          <h3>Go Live</h3>
+          <p>Dashboard provisioning, depository linking, and segment activation happen automatically on approval.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== STATS ============== -->
+  <section class="bo-stats">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3 col-6">
+          <div class="bo-stat">
+            <div class="bo-stat-value" data-counter="12" data-suffix="x">0</div>
+            <div class="bo-stat-label">faster onboarding</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="bo-stat">
+            <div class="bo-stat-value" data-counter="94" data-suffix="%">0</div>
+            <div class="bo-stat-label">completion rate</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="bo-stat">
+            <div class="bo-stat-value" data-counter="2400" data-suffix="+">0</div>
+            <div class="bo-stat-label">brokers onboarded</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="bo-stat">
+            <div class="bo-stat-value" data-counter="18">0</div>
+            <div class="bo-stat-label">integrations</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== TESTIMONIALS ============== -->
+  <section class="bo-section">
+    <div class="container">
+      <div class="text-center" data-aos="fade-up">
+        <span class="bo-eyebrow">Customer stories</span>
+        <h2 class="mx-auto" style="max-width: 720px">What ops &amp; compliance leaders say.</h2>
+      </div>
+
+      <div class="bo-testimonial-wrap" data-aos="fade-up" data-aos-delay="100" style="margin-top: 50px">
+        <div class="glass bo-testimonial-card bo-testimonial-slide active">
+          <div class="bo-testimonial-quote">"We cut broker onboarding from 19 days to under 6 hours. Compliance loves it as much as our brokers do."</div>
+          <div class="bo-testimonial-meta">
+            <div class="bo-testimonial-avatar">PM</div>
+            <div class="text-start">
+              <div class="bo-testimonial-name">Priya Mehta</div>
+              <div class="bo-testimonial-role">Head of Operations · Castlerock Securities</div>
+            </div>
+          </div>
+        </div>
+        <div class="glass bo-testimonial-card bo-testimonial-slide">
+          <div class="bo-testimonial-quote">"The auditor walked in expecting weeks of paperwork. We exported the trail in 11 minutes. They left impressed."</div>
+          <div class="bo-testimonial-meta">
+            <div class="bo-testimonial-avatar">DO</div>
+            <div class="text-start">
+              <div class="bo-testimonial-name">David Okoye</div>
+              <div class="bo-testimonial-role">Chief Compliance Officer · Argosy Insurance</div>
+            </div>
+          </div>
+        </div>
+        <div class="glass bo-testimonial-card bo-testimonial-slide">
+          <div class="bo-testimonial-quote">"Onboarding used to be the bottleneck on every new market launch. BrokerOnBoard removed it entirely."</div>
+          <div class="bo-testimonial-meta">
+            <div class="bo-testimonial-avatar">LA</div>
+            <div class="text-start">
+              <div class="bo-testimonial-name">Lina Aaltonen</div>
+              <div class="bo-testimonial-role">COO · Meridian Brokerage</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bo-carousel-dots" role="tablist" aria-label="Testimonials">
+          <button class="active" aria-label="Show testimonial 1"></button>
+          <button aria-label="Show testimonial 2"></button>
+          <button aria-label="Show testimonial 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== PRICING ============== -->
+  <section class="bo-section" id="pricing">
+    <div class="container text-center">
+      <div data-aos="fade-up">
+        <span class="bo-eyebrow">Pricing</span>
+        <h2 class="mx-auto" style="max-width: 720px">Pricing that scales with your pipeline.</h2>
+        <p class="bo-section-sub mx-auto" style="margin-bottom: 32px">Pay per completed onboarding. No seat counts. No surprises.</p>
+
+        <div class="bo-pricing-toggle" role="tablist" aria-label="Billing period">
+          <div class="bo-pricing-toggle-slider"></div>
+          <button class="active" data-mode="monthly" role="tab" aria-selected="true">Monthly</button>
+          <button data-mode="yearly" role="tab" aria-selected="false">Yearly <span style="font-size:.7rem;opacity:.7">−20%</span></button>
+        </div>
+      </div>
+
+      <div class="row g-4 text-start" style="margin-top: 12px">
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="glass bo-pricing-card position-relative">
+            <div class="bo-pricing-tier">Starter</div>
+            <div class="d-flex align-items-end" style="gap: 6px">
+              <span class="bo-pricing-price">$<span data-price-monthly data-price-yearly="4,790">499</span></span>
+              <span class="bo-pricing-price-period" data-period>/mo</span>
+            </div>
+            <p class="bo-pricing-desc">For brokerages onboarding fewer than 25 brokers a month.</p>
+            <ul class="bo-pricing-features">
+              <li><i class="bi bi-check-lg"></i> 25 onboardings per month</li>
+              <li><i class="bi bi-check-lg"></i> Core KYC + e-signature</li>
+              <li><i class="bi bi-check-lg"></i> 3 admin seats</li>
+              <li><i class="bi bi-check-lg"></i> Email support, 24h response</li>
+              <li><i class="bi bi-check-lg"></i> Standard 99.9% SLA</li>
+            </ul>
+            <a href="#" class="btn-pill btn-pill-ghost" style="justify-content:center">Start free trial</a>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass bo-pricing-card featured position-relative">
+            <span class="bo-pricing-badge">Most popular</span>
+            <div class="bo-pricing-tier">Growth</div>
+            <div class="d-flex align-items-end" style="gap: 6px">
+              <span class="bo-pricing-price">$<span data-price-monthly data-price-yearly="14,390">1,499</span></span>
+              <span class="bo-pricing-price-period" data-period>/mo</span>
+            </div>
+            <p class="bo-pricing-desc">For growing teams that need every integration.</p>
+            <ul class="bo-pricing-features">
+              <li><i class="bi bi-check-lg"></i> 250 onboardings per month</li>
+              <li><i class="bi bi-check-lg"></i> Full compliance engine</li>
+              <li><i class="bi bi-check-lg"></i> Salesforce + DocuSign integrations</li>
+              <li><i class="bi bi-check-lg"></i> 15 admin seats</li>
+              <li><i class="bi bi-check-lg"></i> Priority support, 4h response</li>
+              <li><i class="bi bi-check-lg"></i> 99.95% SLA</li>
+            </ul>
+            <a href="#" class="btn-pill btn-pill-light" style="justify-content:center">Start free trial</a>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mx-auto" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass bo-pricing-card position-relative">
+            <div class="bo-pricing-tier">Enterprise</div>
+            <div class="d-flex align-items-end" style="gap: 6px">
+              <span class="bo-pricing-price">Custom</span>
+            </div>
+            <p class="bo-pricing-desc">Unlimited volume, dedicated regional infrastructure, white-glove implementation.</p>
+            <ul class="bo-pricing-features">
+              <li><i class="bi bi-check-lg"></i> Unlimited onboardings</li>
+              <li><i class="bi bi-check-lg"></i> Dedicated CSM + solutions engineer</li>
+              <li><i class="bi bi-check-lg"></i> SOC 2 + ISO custom controls</li>
+              <li><i class="bi bi-check-lg"></i> Unlimited admin seats</li>
+              <li><i class="bi bi-check-lg"></i> 24/7 pager, 15-min response</li>
+              <li><i class="bi bi-check-lg"></i> 99.99% SLA with financial credits</li>
+              <li><i class="bi bi-check-lg"></i> Regional data residency</li>
+            </ul>
+            <a href="#" class="btn-pill btn-pill-ghost" style="justify-content:center">Contact Sales</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FAQ ============== -->
+  <section class="bo-section" id="faq">
+    <div class="container">
+      <div data-aos="fade-up" class="text-center">
+        <span class="bo-eyebrow">FAQ</span>
+        <h2 class="mx-auto" style="max-width: 720px">Questions, answered.</h2>
+      </div>
+      <div class="row justify-content-center" style="margin-top: 50px">
+        <div class="col-lg-9" data-aos="fade-up" data-aos-delay="100">
+          <div class="bo-faq">
+            <div class="bo-faq-item">
+              <button class="bo-faq-q" aria-expanded="false">
+                <span>How long does implementation take?</span>
+                <span class="bo-faq-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="bo-faq-a">Most teams are live in 7 business days. Our white-glove team handles SSO, integrations, and template migration. Enterprise rollouts with custom workflows typically take 3-4 weeks.</div>
+            </div>
+            <div class="bo-faq-item">
+              <button class="bo-faq-q" aria-expanded="false">
+                <span>Can we migrate broker data from our current system?</span>
+                <span class="bo-faq-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="bo-faq-a">Yes. We support CSV, Salesforce, HubSpot, and direct database imports. Our team handles the migration as part of onboarding — no consultant needed.</div>
+            </div>
+            <div class="bo-faq-item">
+              <button class="bo-faq-q" aria-expanded="false">
+                <span>Which platforms do you integrate with?</span>
+                <span class="bo-faq-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="bo-faq-a">Salesforce, HubSpot, DocuSign, Dropbox Sign, Slack, Microsoft Teams, Okta, Azure AD, Workday, NetSuite, and eight more out of the box. REST API and webhooks cover everything else.</div>
+            </div>
+            <div class="bo-faq-item">
+              <button class="bo-faq-q" aria-expanded="false">
+                <span>How is sensitive broker data protected?</span>
+                <span class="bo-faq-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="bo-faq-a">AES-256 at rest, TLS 1.3 in transit, regional data residency available, SOC 2 Type II audited annually. Field-level encryption for PII; full audit log for every read and write.</div>
+            </div>
+            <div class="bo-faq-item">
+              <button class="bo-faq-q" aria-expanded="false">
+                <span>How does pricing work for seasonal volume?</span>
+                <span class="bo-faq-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="bo-faq-a">Starter and Growth bill by completed onboarding, not seat count. If you onboard nothing in a month, you pay the base only. Enterprise plans include volume true-up at quarter end.</div>
+            </div>
+            <div class="bo-faq-item">
+              <button class="bo-faq-q" aria-expanded="false">
+                <span>What's your support SLA?</span>
+                <span class="bo-faq-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              </button>
+              <div class="bo-faq-a">Starter: 24h email response. Growth: 4h priority response, 99.95% uptime. Enterprise: 15-minute pager, dedicated CSM, 99.99% uptime with financial credits if missed.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FINAL CTA ============== -->
+  <section class="bo-final">
+    <div class="bo-final-aurora" aria-hidden="true"></div>
+    <div class="bo-final-noise bo-hero-noise" aria-hidden="true"></div>
+    <div class="container">
+      <div class="glass bo-final-card" data-aos="fade-up">
+        <h2>Stop losing brokers to paperwork.</h2>
+        <p class="bo-final-sub">See BrokerOnBoard in action. Live demo in 30 minutes — tailored to your jurisdiction.</p>
+        <form class="bo-final-form" onsubmit="event.preventDefault();">
+          <label for="cta-email" class="visually-hidden">Work email</label>
+          <input id="cta-email" class="bo-final-input" type="email" placeholder="you@brokerage.com" required />
+          <button type="submit" class="btn-pill btn-pill-light">Request Demo <i class="bi bi-arrow-right"></i></button>
+        </form>
+        <div class="bo-final-micro">No credit card · 14-day trial · White-glove onboarding</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="bo-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="bo-footer-brand">
+            <svg viewBox="0 0 32 32" fill="none" width="28" height="28" aria-hidden="true">
+              <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.6"/>
+              <ellipse cx="16" cy="16" rx="14" ry="6" stroke="currentColor" stroke-width="1.6" transform="rotate(45 16 16)"/>
+              <ellipse cx="16" cy="16" rx="14" ry="6" stroke="currentColor" stroke-width="1.6" transform="rotate(-45 16 16)"/>
+              <circle cx="16" cy="16" r="2.4" fill="currentColor"/>
+            </svg>
+            <span>BrokerOnBoard</span>
+          </div>
+          <p class="bo-footer-tag">The operations layer for modern brokerages. Built for the most regulated industry on earth.</p>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#">Platform</a></li>
+            <li><a href="#">KYC</a></li>
+            <li><a href="#">Compliance</a></li>
+            <li><a href="#">E-Signature</a></li>
+            <li><a href="#">Integrations</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Customers</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">DPA</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="bo-footer-bottom">
+        <div class="bo-footer-copy">© 2026 BrokerOnBoard, Inc. · Made for brokers, by brokers.</div>
+        <div class="bo-footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

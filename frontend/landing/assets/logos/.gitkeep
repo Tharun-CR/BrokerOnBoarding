@@ -1,0 +1,4 @@
+# Drop SVG broker/insurance logo wordmarks here.
+# The marquee in index.html currently uses inline text placeholders
+# (NORTHWIND, MERIDIAN, CASTLEROCK, etc.). Swap them for <img src="assets/logos/yours.svg">
+# when you have the real assets.
